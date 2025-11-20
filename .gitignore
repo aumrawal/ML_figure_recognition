@@ -1,0 +1,13 @@
+# Python venv
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS junk
+.DS_Store
+
+# Jupyter checkpoints (if any)
+.ipynb_checkpoints/
